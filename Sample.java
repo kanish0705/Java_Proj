@@ -6,6 +6,8 @@ class Sample
      System.out.println("Configuring github webhook");
      System.out.println("configuring github webhook for freestyle project");
      System.out.println("configuring the github webhook and notification in the pipeline project");
+    int a = 10;
+      System.out.println(a);
     }
   }
 
